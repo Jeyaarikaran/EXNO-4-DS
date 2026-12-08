@@ -134,7 +134,7 @@ ridge = SelectFromModel(
 ridge.fit(X_scaled, y)
 
 print("L2 Selection:", X.columns[ridge.get_support()].tolist())
-```
+``` 
 
 
 
