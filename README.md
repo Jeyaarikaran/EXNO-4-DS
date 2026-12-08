@@ -142,5 +142,4 @@ print("L2 Selection:", X.columns[ridge.get_support()].tolist())
 
 
 # RESULT:
-
-      The given data and perform Feature Scaling and Feature Selection process and save the data to a file has been successfully verified.
+The given data and perform Feature Scaling and Feature Selection process and save the data to a file has been successfully verified.
